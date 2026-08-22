@@ -1,0 +1,107 @@
+WEB SECURITY TESTING CHECKLIST
+==============================
+
+AUTHENTICATION
+--------------
+
+[ ] Verify login requires valid credentials.
+
+[ ] Verify invalid username is rejected.
+
+[ ] Verify invalid password is rejected.
+
+[ ] Verify empty username validation.
+
+[ ] Verify empty password validation.
+
+[ ] Verify password is masked.
+
+[ ] Verify account lockout behavior after repeated failed attempts.
+
+[ ] Verify logout functionality.
+
+
+PASSWORD SECURITY
+-----------------
+
+[ ] Verify minimum password requirements.
+
+[ ] Verify weak passwords are rejected if required.
+
+[ ] Verify password is not displayed in plain text.
+
+[ ] Verify password is not exposed unnecessarily in browser responses.
+
+[ ] Verify password reset functionality requires appropriate verification.
+
+
+AUTHORIZATION
+-------------
+
+[ ] Verify authenticated users can access authorized resources.
+
+[ ] Verify unauthorized users cannot access protected pages.
+
+[ ] Verify users cannot access another user's private information.
+
+[ ] Verify role-based access restrictions where applicable.
+
+
+SESSION MANAGEMENT
+------------------
+
+[ ] Verify session is created after successful login.
+
+[ ] Verify session is terminated after logout.
+
+[ ] Verify protected pages are not accessible after logout using browser navigation.
+
+[ ] Verify session timeout behavior.
+
+[ ] Verify sensitive pages require authentication.
+
+
+INPUT VALIDATION
+----------------
+
+[ ] Verify input fields validate user-provided data.
+
+[ ] Verify special characters are handled safely.
+
+[ ] Verify unexpected input does not break the application.
+
+[ ] Verify input length restrictions.
+
+[ ] Verify client-side and server-side validation where applicable.
+
+
+DATA PROTECTION
+---------------
+
+[ ] Verify sensitive information is not unnecessarily displayed.
+
+[ ] Verify HTTPS is used for sensitive communication.
+
+[ ] Verify sensitive information is not exposed in URLs unnecessarily.
+
+[ ] Verify error messages do not reveal unnecessary technical information.
+
+
+GENERAL SECURITY
+----------------
+
+[ ] Verify unauthorized access is prevented.
+
+[ ] Verify error messages are user-friendly.
+
+[ ] Verify security-related events are handled appropriately.
+
+[ ] Verify application behavior remains stable with unexpected input.
+
+
+TESTING NOTE
+------------
+
+This checklist is intended for safe and non-destructive QA practice.
+Testing should only be performed on applications where the tester has
+permission to test.
