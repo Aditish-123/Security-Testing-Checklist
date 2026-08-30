@@ -1,0 +1,41 @@
+SECURITY TEST REPORT
+====================
+
+Project Name:
+Security Testing Checklist
+
+Testing Type:
+Manual Security Testing Practice
+
+Testing Areas:
+
+- Authentication
+- Authorization
+- Session Management
+- Password Security
+- Input Validation
+- Data Protection
+- Error Handling
+
+Total Test Cases:
+15
+
+Testing Approach:
+
+Security-related test scenarios were documented to verify
+basic authentication, authorization and session controls.
+
+Expected Outcome:
+
+The application should protect user accounts and sensitive
+information while preventing unauthorized access.
+
+Final Status:
+
+Practice Documentation Completed
+
+Important Note:
+
+This repository is created for educational and QA practice purposes.
+The sample bug reports are examples and are not claims about a
+specific real application.
