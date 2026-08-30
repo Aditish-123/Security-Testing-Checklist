@@ -1,0 +1,79 @@
+SECURITY BUG REPORT EXAMPLES
+============================
+
+BUG-001
+
+Bug Title:
+Protected page accessible after logout
+
+Severity:
+High
+
+Priority:
+High
+
+Module:
+Authentication / Session Management
+
+Expected Result:
+After logout, protected pages should require the user to log in again.
+
+Actual Result:
+A protected page may remain accessible through browser navigation.
+
+Status:
+Sample / To Be Verified
+
+
+--------------------------------
+
+
+BUG-002
+
+Bug Title:
+Detailed technical information exposed in error message
+
+Severity:
+Medium
+
+Priority:
+Medium
+
+Module:
+Error Handling
+
+Expected Result:
+The application should display a user-friendly error message without exposing unnecessary technical details.
+
+Actual Result:
+Technical details may be displayed to the user.
+
+Status:
+Sample / To Be Verified
+
+
+--------------------------------
+
+
+BUG-003
+
+Bug Title:
+User accesses restricted functionality
+
+Severity:
+High
+
+Priority:
+High
+
+Module:
+Authorization
+
+Expected Result:
+Users should only access functionality allowed for their assigned role.
+
+Actual Result:
+A user may be able to access restricted functionality.
+
+Status:
+Sample / To Be Verified
