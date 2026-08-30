@@ -1,0 +1,134 @@
+SECURITY TEST CASES
+===================
+
+TC001
+Test Case: Verify valid user login
+
+Expected Result:
+User should successfully log in with valid credentials.
+
+
+--------------------------------
+
+TC002
+Test Case: Verify invalid login credentials
+
+Expected Result:
+The system should reject invalid credentials and display an appropriate message.
+
+
+--------------------------------
+
+TC003
+Test Case: Verify password masking
+
+Expected Result:
+Password characters should be hidden while entering the password.
+
+
+--------------------------------
+
+TC004
+Test Case: Verify empty login fields
+
+Expected Result:
+The system should display validation messages when required fields are empty.
+
+
+--------------------------------
+
+TC005
+Test Case: Verify logout functionality
+
+Expected Result:
+User session should end successfully after logout.
+
+
+--------------------------------
+
+TC006
+Test Case: Verify protected page access after logout
+
+Expected Result:
+Protected pages should require authentication after logout.
+
+
+--------------------------------
+
+TC007
+Test Case: Verify session timeout
+
+Expected Result:
+Inactive sessions should expire according to application requirements.
+
+
+--------------------------------
+
+TC008
+Test Case: Verify unauthorized access
+
+Expected Result:
+Unauthorized users should not be able to access protected resources.
+
+
+--------------------------------
+
+TC009
+Test Case: Verify user access control
+
+Expected Result:
+Users should only access resources permitted for their role.
+
+
+--------------------------------
+
+TC010
+Test Case: Verify sensitive information protection
+
+Expected Result:
+Sensitive information should not be unnecessarily exposed.
+
+
+--------------------------------
+
+TC011
+Test Case: Verify HTTPS usage
+
+Expected Result:
+Sensitive communication should use secure HTTPS connections.
+
+
+--------------------------------
+
+TC012
+Test Case: Verify error message security
+
+Expected Result:
+Error messages should not expose unnecessary technical or sensitive information.
+
+
+--------------------------------
+
+TC013
+Test Case: Verify input validation
+
+Expected Result:
+Unexpected or invalid input should be handled safely.
+
+
+--------------------------------
+
+TC014
+Test Case: Verify password reset security
+
+Expected Result:
+Password reset functionality should require appropriate user verification.
+
+
+--------------------------------
+
+TC015
+Test Case: Verify account lockout behavior
+
+Expected Result:
+Repeated failed login attempts should be handled according to security requirements.
